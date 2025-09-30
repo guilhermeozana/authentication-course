@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\authorization\\musthavecreatedweatherforecastrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\authorization\\musthavecreatedweatherforecastrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\authorization\\musthavecreatedweatherforecasthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\authorization\\musthavecreatedweatherforecasthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\authorization\\musthavecreatedweatherforecastattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\authorization\\musthavecreatedweatherforecastattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\authorization\\policymetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\authorization\\policymetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6005F7E8-F39C-42A9-A25D-0589F5C187E8}|WebApiAuthentication.Authorization\\WebApiAuthentication.Authorization.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.authorization\\authorizationpolicies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6005F7E8-F39C-42A9-A25D-0589F5C187E8}|WebApiAuthentication.Authorization\\WebApiAuthentication.Authorization.csproj|solutionrelative:webapiauthentication.authorization\\authorizationpolicies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\weatherforecastrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\weatherforecastrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\role-and-attribute-based-authorization\\webapiauthentication.api\\webapiauthentication.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CBE4706A-134E-4418-9B52-A35EA4483250}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\webapiauthentication.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA1wBsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:56:12.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MustHaveCreatedWeatherForecastRequirement.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastRequirement.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastRequirement.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastRequirement.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastRequirement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:41:14.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MustHaveCreatedWeatherForecastHandler.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastHandler.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastHandler.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastHandler.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastHandler.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:44:26.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Program.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Program.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:26:24.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MustHaveCreatedWeatherForecastAttribute.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastAttribute.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastAttribute.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastAttribute.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Authorization\\MustHaveCreatedWeatherForecastAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T18:43:13.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PolicyMetadata.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\PolicyMetadata.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Authorization\\PolicyMetadata.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\Authorization\\PolicyMetadata.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Authorization\\PolicyMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T17:20:44.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthorizationPolicies.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Authorization\\AuthorizationPolicies.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Authorization\\AuthorizationPolicies.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Authorization\\AuthorizationPolicies.cs",
+              "RelativeToolTip": "WebApiAuthentication.Authorization\\AuthorizationPolicies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T14:28:35.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherForecastRepository.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\WeatherForecastRepository.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\WeatherForecastRepository.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\WeatherForecastRepository.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\WeatherForecastRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:21:21.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\WeatherForecast.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T11:56:10.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WebApiAuthentication.Api.http",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\WebApiAuthentication.Api.http",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\WebApiAuthentication.Api.http",
+              "ToolTip": "C:\\courses\\authentication-course\\role-and-attribute-based-authorization\\WebApiAuthentication.Api\\WebApiAuthentication.Api.http",
+              "RelativeToolTip": "WebApiAuthentication.Api\\WebApiAuthentication.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-29T11:16:08.296Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
