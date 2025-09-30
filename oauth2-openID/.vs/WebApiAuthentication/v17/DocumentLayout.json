@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\courses\\authentication-course\\oauth2-openID\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|solutionrelative:webapiauthentication.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|solutionrelative:webapiauthentication.client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.client\\webapiauthentication.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|solutionrelative:webapiauthentication.client\\webapiauthentication.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.demoidp\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|solutionrelative:webapiauthentication.demoidp\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.demoidp\\pages\\testusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|solutionrelative:webapiauthentication.demoidp\\pages\\testusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.client\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|solutionrelative:webapiauthentication.client\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.api\\controllers\\claimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\controllers\\claimscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E87A15BE-209B-3E1C-9E82-DAB84D4934EC}|WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj|solutionrelative:webapiauthentication.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.demoidp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|solutionrelative:webapiauthentication.demoidp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.api\\webapiauthentication.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{662E0D89-86BC-9B54-222A-AD1EFDD9840E}|WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj|solutionrelative:webapiauthentication.api\\webapiauthentication.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|c:\\courses\\authentication-course\\oauth2-openid\\webapiauthentication.demoidp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6ADB1AE-432C-3573-C428-56A58A56D864}|WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj|solutionrelative:webapiauthentication.demoidp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TestUsers.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Pages\\TestUsers.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.DemoIDP\\Pages\\TestUsers.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Pages\\TestUsers.cs",
+              "RelativeToolTip": "WebApiAuthentication.DemoIDP\\Pages\\TestUsers.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:47:18.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Client\\appsettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\appsettings.json",
+              "RelativeToolTip": "WebApiAuthentication.Client\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T13:10:52.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Client\\Program.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\Program.cs",
+              "RelativeToolTip": "WebApiAuthentication.Client\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:10:43.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebApiAuthentication.Client",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj",
+              "RelativeToolTip": "WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T13:09:19.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Client\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApiAuthentication.Client\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:50:35.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Config.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Config.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.DemoIDP\\Config.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Config.cs",
+              "RelativeToolTip": "WebApiAuthentication.DemoIDP\\Config.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwCsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:24:20.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Program.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\Program.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:17:18.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\appsettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\appsettings.json",
+              "RelativeToolTip": "WebApiAuthentication.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T12:40:02.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClaimsController.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\Controllers\\ClaimsController.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Controllers\\ClaimsController.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\Controllers\\ClaimsController.cs",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Controllers\\ClaimsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:56:28.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Client\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Client\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApiAuthentication.Client\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T12:46:33.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication.DemoIDP\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApiAuthentication.DemoIDP\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T12:46:24.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApiAuthentication.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T12:40:06.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WebApiAuthentication.Api",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj",
+              "RelativeDocumentMoniker": "WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj",
+              "RelativeToolTip": "WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T12:40:14.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication.DemoIDP\\Program.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\oauth2-openID\\WebApiAuthentication.DemoIDP\\Program.cs",
+              "RelativeToolTip": "WebApiAuthentication.DemoIDP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:23:29.994Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

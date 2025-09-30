@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "WebApiAuthentication.Client\\WebApiAuthentication.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebApiAuthentication.Api\\WebApiAuthentication.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebApiAuthentication.DemoIDP\\WebApiAuthentication.DemoIDP.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
