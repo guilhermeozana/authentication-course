@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\courses\\authentication-course\\WebApiAuthentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\webapiauthentication.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\webapiauthentication.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|c:\\courses\\authentication-course\\webapiauthentication\\webapiauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A703EAFC-2F70-4E21-8CD4-0E3EC00877F3}|WebApiAuthentication\\WebApiAuthentication.csproj|solutionrelative:webapiauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\appsettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\appsettings.json",
+              "RelativeToolTip": "WebApiAuthentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-24T07:40:37.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\Program.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Program.cs",
+              "RelativeToolTip": "WebApiAuthentication\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:09:26.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApiAuthentication\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwCUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:27:21.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApiAuthentication\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:23:43.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\appsettings.Development.json",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\appsettings.Development.json",
+              "RelativeToolTip": "WebApiAuthentication\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-24T07:40:42.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApiAuthentication\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-24T07:44:39.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\WeatherForecast.cs",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApiAuthentication\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T14:17:15.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApiAuthentication.http",
+              "DocumentMoniker": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\WebApiAuthentication.http",
+              "RelativeDocumentMoniker": "WebApiAuthentication\\WebApiAuthentication.http",
+              "ToolTip": "C:\\courses\\authentication-course\\WebApiAuthentication\\WebApiAuthentication\\WebApiAuthentication.http",
+              "RelativeToolTip": "WebApiAuthentication\\WebApiAuthentication.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-24T14:17:16.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

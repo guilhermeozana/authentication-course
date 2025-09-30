@@ -1,0 +1,13 @@
+@WebApiAuthentication_HostAddress = http://localhost:5259
+
+GET {{WebApiAuthentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+POST {{WebApiAuthentication_HostAddress}}/account/login/
+Accept: application/json
+Content-type: application/json
+{
+  "Username": "Guilherme",
+  "Password": "Test123"
+}
